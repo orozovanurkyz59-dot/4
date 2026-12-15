@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>НИУ КЭУ им. М. Рыскулбекова — Бишкек</title>
+<meta name="claude:search" content="Многостраничный сайт Научно-исследовательского университета «Кыргызский экономический университет имени Мусы Рыскулбекова» (НИУ КЭУ) в Бишкеке: приём, факультеты и кафедры, новости, наука, международное сотрудничество, студенческая жизнь, контакты и форма обратной связи. Оформление в тёмно-синих и золотых тонах, как у академического портала keu.kg. Учебный макет вуза.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b2433;--mut:#5b667a;--navy:#0b2a5b;--navy2:#1a4a9c;--gold:#c9a227;--line:#e1e6f0;--h:#0b2a5b;--sh:0 6px 20px rgba(11,42,91,.09);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1424;--card:#16203a;--tx:#e8edf8;--mut:#9aa7c2;--line:#26324f;--h:#a9c6ff;--sh:0 6px 20px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1424;--card:#16203a;--tx:#e8edf8;--mut:#9aa7c2;--line:#26324f;--h:#a9c6ff;--sh:0 6px 20px rgba(0,0,0,.4);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--h);line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(28px,5vw,46px)}h2{font-size:clamp(23px,3.4vw,32px)}h3{font-size:19px}
+p{margin:0 0 1em}a{color:var(--navy2)}
+.wrap{max-width:1160px;margin:auto;padding:0 18px}
+.sec{padding:48px 0}.sec.alt{background:var(--card)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:22px}.sh h2{margin:0}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--sh)}
+.card h3{margin-bottom:.35em}.card p{color:var(--mut);margin:0}.card ul{margin:0;padding-left:20px;color:var(--mut)}
+.ic{font-size:30px;margin-bottom:8px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font:600 16px system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;min-height:46px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.bg1{background:var(--gold);color:#1b1b1b}.bo{border-color:#fff;color:#fff;background:none}.bn{background:var(--navy);color:#fff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff}
+.hd .wrap{display:flex;align-items:center;gap:14px;height:66px}
+.logo{display:flex;gap:10px;align-items:center;color:#fff;text-decoration:none;line-height:1.15}
+.logo b{font:700 18px Georgia,serif}.logo small{display:block;font-size:11px;opacity:.8}
+nav{margin-left:auto}nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;align-items:center}
+nav a,.dd{color:#fff;text-decoration:none;padding:9px 12px;border-radius:8px;font:15px system-ui,sans-serif;background:none;border:0;cursor:pointer;display:block}
+nav a:hover,.dd:hover{background:rgba(255,255,255,.13)}nav a.on{color:var(--gold)}
+nav a.cta{background:var(--gold);color:#1b1b1b;font-weight:700}
+li.has{position:relative}.sub{display:none;position:absolute;top:100%;left:0;min-width:270px;background:var(--card);border-radius:10px;box-shadow:var(--sh);padding:6px;border:1px solid var(--line)}
+.sub a{color:var(--tx)}.sub a:hover{background:var(--bg)}
+.has:hover .sub,.has.open .sub,.has:focus-within .sub{display:block}
+.burger{display:none;margin-left:auto;background:none;border:2px solid #fff;color:#fff;border-radius:8px;width:46px;height:42px;font-size:22px;cursor:pointer}
+@media(max-width:980px){.burger{display:block}.logo small{display:none}nav{position:absolute;left:0;right:0;top:100%;background:var(--navy);display:none;max-height:calc(100vh - 80px);overflow:auto;margin:0}nav.open{display:block}nav ul{flex-direction:column;align-items:stretch;padding:8px 18px 18px;gap:2px}nav a,.dd{padding:13px 12px;text-align:left;width:100%}.sub{display:block;position:static;background:rgba(255,255,255,.07);box-shadow:none;border:0;margin-left:10px}.sub a{color:#fff}.sub a:hover{background:rgba(255,255,255,.12)}}
+.hero{background:linear-gradient(135deg,#0b2a5b 0%,#1a4a9c 100%);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:48px solid rgba(201,162,39,.25)}
+.hero .wrap{position:relative;z-index:1}.hero h1{color:#fff;max-width:760px}.hero p{max-width:640px;font-size:18px;opacity:.92}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 34px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.st div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:14px 16px}
+.st b{display:block;font:700 30px Georgia,serif;color:var(--gold)}.st span{font-size:14px;opacity:.9}
+.ph{background:linear-gradient(135deg,#0b2a5b,#1a4a9c);color:#fff;padding:38px 0}.ph h1{color:#fff;margin:6px 0}.ph p{margin:0;opacity:.9;max-width:680px}
+.crumb{font-size:14px;opacity:.85}.crumb a{color:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--tx);padding:8px 15px;border-radius:99px;cursor:pointer;font:14px system-ui,sans-serif;min-height:40px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:16px system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:46px}
+.srch{max-width:360px;margin-bottom:16px}
+.nc{cursor:pointer;border-top:4px solid var(--gold);transition:transform .15s}.nc:hover{transform:translateY(-3px)}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 8px;color:var(--h)}
+.tile{aspect-ratio:4/3;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;font-size:46px;background:var(--bgc);box-shadow:var(--sh)}
+.tile span{font:600 15px system-ui,sans-serif;margin-top:6px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{padding:16px 18px;cursor:pointer;font-weight:600;color:var(--h);min-height:48px}
+details p{padding:0 18px 16px;margin:0;color:var(--mut)}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}th{color:var(--h)}.tw{overflow-x:auto}
+.fac{display:grid;grid-template-columns:280px 1fr;gap:20px}
+.fl{display:flex;flex-direction:column;gap:8px}.fl .chip{text-align:left;border-radius:12px;padding:12px 14px}
+@media(max-width:760px){.fac{grid-template-columns:1fr}.fl{flex-direction:row;overflow-x:auto}.fl .chip{white-space:nowrap}}
+.tl{border-left:3px solid var(--gold);padding-left:18px}.tl div{margin-bottom:16px}.tl b{color:var(--h)}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:15px}.er{color:#c0392b;font-size:13px;min-height:18px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.ck input{width:22px;min-height:22px;margin-top:3px}
+.ok{text-align:center;padding:30px 10px}.ok .ic{font-size:52px}
+dialog{max-width:620px;width:92%;border:0;border-radius:14px;background:var(--card);color:var(--tx);padding:26px}dialog::backdrop{background:rgba(5,12,30,.6)}
+.ft{background:var(--navy);color:#dbe5fa;padding:40px 0 22px;margin-top:0}.ft h3{color:#fff;font-size:17px}.ft a{color:#dbe5fa;display:block;padding:3px 0;text-decoration:none}.ft a:hover{color:var(--gold)}.ft small{display:block;margin-top:24px;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;opacity:.8}
+.map{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="wrap">
+<a class="logo" href="#home" aria-label="НИУ КЭУ — на главную"><svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#c9a227"/><text x="18" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#0b2a5b" font-family="Georgia,serif">КЭУ</text></svg><span><b>НИУ КЭУ</b><small>им. М. Рыскулбекова · Бишкек</small></span></a>
+<button class="burger" id="bg" aria-label="Открыть меню" aria-expanded="false">☰</button>
+<nav id="nv"><ul id="mn"></ul></nav>
+</div></header>
+<main id="app"></main>
+<footer class="ft"><div class="wrap">
+<div class="g"><div><h3>НИУ КЭУ им. М. Рыскулбекова</h3><p>Научно-исследовательский университет в городе Бишкек. Экономика, финансы, управление, цифровые технологии и право.</p></div>
+<div><h3>Разделы</h3><div id="fl"></div></div>
+<div><h3>Контакты в Бишкеке</h3><p>ул. Тоголок Молдо, 58, г. Бишкек<br>Приёмная комиссия: +996 (312) 00-00-00<br>info@keu.kg<br>Пн–Пт, 9:00–18:00</p></div></div>
+<small>© 2026 НИУ КЭУ им. М. Рыскулбекова. Учебный макет сайта: цифры, телефоны и даты ориентировочные, актуальные сведения — на keu.kg.</small>
+</div></footer>
+<dialog id="dlg"></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const NAV=[['home','Главная'],['admission','Абитуриенту'],['faculties','Факультеты и кафедры'],['news','Новости и объявления'],['about','Об университете'],['science','Наука и инновации'],['international','Международное сотрудничество'],['student-life','Студенческая жизнь'],['contacts','Контакты']];
+const L=Object.fromEntries(NAV),UNI=['about','science','international','student-life'];
+const link=i=>`<a href="#${i}" data-r="${i}">${L[i]}</a>`;
+$('#mn').innerHTML=`<li>${link('home')}</li><li class="has"><button class="dd" aria-haspopup="true">Университет ▾</button><div class="sub">${UNI.map(link).join('')}</div></li><li>${link('faculties')}</li><li>${link('news')}</li><li>${link('contacts')}</li><li><a class="cta" href="#admission" data-r="admission">Абитуриенту</a></li>`;
+$('#fl').innerHTML=NAV.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');
+$('.dd').onclick=e=>e.currentTarget.parentElement.classList.toggle('open');
+$('#bg').onclick=()=>{const o=$('#nv').classList.toggle('open');$('#bg').setAttribute('aria-expanded',o);$('#bg').textContent=o?'✕':'☰'};
+
+const NEWS=[
+{id:1,t:'Открыт приём документов на программы магистратуры',d:'12 декабря 2026',c:'Приём',x:'Приёмная комиссия сообщает о старте предварительной подачи заявлений в магистратуру на 2027/28 учебный год. Подать документы можно лично в Бишкеке или через онлайн-форму на сайте.'},
+{id:2,t:'Международная научно-практическая конференция «Экономика Центральной Азии»',d:'9 декабря 2026',c:'Наука',x:'Приглашаем преподавателей, аспирантов и студентов представить доклады. Лучшие работы будут рекомендованы к публикации в сборнике конференции.'},
+{id:3,t:'Объявление: расписание зимней экзаменационной сессии',d:'7 декабря 2026',c:'Объявления',x:'Расписание сессии опубликовано в деканатах и на страницах факультетов. Просьба заранее проверить аудитории и время консультаций.'},
+{id:4,t:'Подписано соглашение об академической мобильности с вузом-партнёром',d:'3 декабря 2026',c:'Международное',x:'Соглашение предусматривает семестровый обмен студентов, совместные летние школы и стажировки преподавателей.'},
+{id:5,t:'День открытых дверей для школьников и родителей',d:'28 ноября 2026',c:'Событие',x:'Гости познакомились с факультетами, посетили лаборатории цифровой экономики и пообщались с преподавателями и студентами.'},
+{id:6,t:'Студенческий совет объявил набор в клубы на новый семестр',d:'24 ноября 2026',c:'Событие',x:'Работают дебатный, инвестиционный, волонтёрский клубы, клуб предпринимателей и творческая студия.'},
+{id:7,t:'Конкурс грантов на студенческие научные проекты',d:'18 ноября 2026',c:'Наука',x:'Студенческое научное общество принимает заявки на гранты. Победители получат наставника и возможность выступить на конференции.'},
+{id:8,t:'Объявление: стипендии и социальная поддержка студентов',d:'10 ноября 2026',c:'Объявления',x:'Опубликован перечень документов для назначения повышенной и социальной стипендий. Приём заявлений — в деканатах.'}];
+const FAC=[
+{n:'Экономики и менеджмента',i:'📊',d:'Подготовка специалистов в области экономики, управления организациями и предпринимательства.',k:['Кафедра экономической теории','Кафедра менеджмента','Кафедра предпринимательства и инноваций'],p:['Экономика','Менеджмент','Управление проектами']},
+{n:'Финансов и банковского дела',i:'🏦',d:'Финансовые рынки, банки, страхование, налоги и корпоративные финансы.',k:['Кафедра финансов и кредита','Кафедра банковского дела','Кафедра налогов и налогообложения'],p:['Финансы и кредит','Банковское дело','Налоги']},
+{n:'Учёта, анализа и аудита',i:'🧮',d:'Бухгалтерский и управленческий учёт, финансовый анализ, аудит и МСФО.',k:['Кафедра бухгалтерского учёта','Кафедра аудита и контроля','Кафедра экономического анализа'],p:['Учёт и аудит','Экономический анализ','МСФО']},
+{n:'Международной торговли и туризма',i:'🌍',d:'Внешнеэкономическая деятельность, логистика, таможенное дело, туризм и сервис.',k:['Кафедра мировой экономики','Кафедра логистики и таможни','Кафедра туризма и сервиса'],p:['Международные отношения','Логистика','Туризм']},
+{n:'Цифровой экономики и ИТ',i:'💻',d:'Цифровая трансформация бизнеса, анализ данных, информационные системы и электронная коммерция.',k:['Кафедра прикладной информатики','Кафедра анализа данных','Кафедра цифровых технологий в бизнесе'],p:['Бизнес-информатика','Аналитика данных','Электронная коммерция']},
+{n:'Права и государственного управления',i:'⚖️',d:'Экономическое и гражданское право, государственная и муниципальная служба.',k:['Кафедра гражданского права','Кафедра государственного управления','Кафедра хозяйственного права'],p:['Юриспруденция','Государственное управление']}];
+const FAQ=[['С какого возраста можно подавать документы?','Подавать документы могут выпускники школ и колледжей с аттестатом о среднем образовании. Магистратура — для лиц с дипломом бакалавра или специалиста.'],['Нужны ли результаты ОРТ?','Для поступления на бакалавриат необходим сертификат общереспубликанского тестирования. Для отдельных категорий действуют особые условия.'],['Есть ли общежитие?','Иногородним студентам предоставляются места в общежитии. Заявление подаётся вместе с документами.'],['Можно ли подать документы онлайн?','Да. Заполните форму обращения в разделе «Контакты» и выберите тему «Приёмная комиссия» — специалист свяжется с вами.'],['Как оплачивается обучение?','Предусмотрены бюджетные места и контракт. Стоимость по направлениям уточняйте в приёмной комиссии.']];
+const GAL=[['🏛️','Главный корпус','#0b2a5b,#1a4a9c'],['📚','Научная библиотека','#7a5a0a,#c9a227'],['🎓','Выпускной вечер','#12356e,#3c6fc4'],['🧑‍💻','Компьютерный класс','#1c3b3a,#2f8f83'],['🎤','Конференц-зал','#4a2a6b,#8a5cc4'],['⚽','Спортивный комплекс','#7b2a2a,#d1604a']];
+const cards=a=>a.map(([i,t,d])=>`<div class="card"><div class="ic">${i}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+const ph=(t,s)=>`<section class="ph"><div class="wrap"><div class="crumb"><a href="#home">Главная</a> / ${t}</div><h1>${t}</h1><p>${s}</p></div></section>`;
+const sec=(c,alt)=>`<section class="sec${alt?' alt':''}"><div class="wrap">${c}</div></section>`;
+const nwBox=(lim)=>`<div class="nw" data-lim="${lim}"></div>`;
+const facCards=()=>`<div class="g">${FAC.map(f=>`<a class="card" style="text-decoration:none;color:inherit" href="#faculties"><div class="ic">${f.i}</div><h3>${f.n}</h3><p>${f.d}</p></a>`).join('')}</div>`;
+const gallery=()=>`<div class="g">${GAL.map(([e,t,c])=>`<div class="tile" role="img" aria-label="${t}: иллюстрация кампуса НИУ КЭУ" style="--bgc:linear-gradient(135deg,${c})">${e}<span>${t}</span></div>`).join('')}</div>`;
+let TOPIC='';
+const R={
+home:{t:'НИУ КЭУ им. М. Рыскулбекова — Бишкек',h:()=>`<section class="hero"><div class="wrap"><h1>Добро пожаловать в НИУ КЭУ имени Мусы Рыскулбекова</h1><p>Научно-исследовательский университет в Бишкеке: экономика, финансы, управление и цифровые технологии для будущего Кыргызстана и региона.</p><div class="btns"><a class="btn bg1" href="#admission">Поступить</a><a class="btn bo" href="#faculties">Факультеты</a></div><div class="st"><div><b data-n="12000" data-s="+">0</b><span>студентов</span></div><div><b data-n="60" data-s="+">0</b><span>образовательных программ</span></div><div><b data-n="70" data-s="+">0</b><span>лет истории</span></div><div><b data-n="40" data-s="+">0</b><span>вузов-партнёров</span></div></div></div></section>`
++sec(`<div class="sh"><h2>Новости и объявления</h2><a class="btn bn" href="#news">Все новости</a></div>${nwBox(4)}`)
++sec(`<div class="sh"><h2>Факультеты и направления</h2><a class="btn bn" href="#faculties">Подробнее</a></div>${facCards()}`,1)
++sec(`<h2>Кампус и студенческая жизнь</h2>${gallery()}`)
++sec(`<div class="g g2"><div><h2>Свяжитесь с нами</h2><p>Адрес: ул. Тоголок Молдо, 58, Бишкек. Телефон приёмной: +996 (312) 00-00-00. Почта: info@keu.kg. Ответим в рабочие дни.</p><a class="btn bn" href="#contacts">Все контакты</a></div><div class="fw"></div></div>`,1)},
+admission:{t:'Абитуриенту',h:()=>ph('Абитуриенту','Правила приёма, направления, документы, сроки и ответы на частые вопросы.')
++sec(`<div class="g g2"><div class="card"><h3>Правила приёма</h3><ul><li>Приём на бакалавриат — по результатам ОРТ.</li><li>Магистратура — по конкурсу диплома и вступительному испытанию.</li><li>Предусмотрены бюджетные места и контракт.</li><li>Льготные категории поступают по установленным квотам.</li></ul></div><div class="card"><h3>Сроки (ориентировочно)</h3><div class="tl"><div><b>20 июня</b><br>Начало приёма документов</div><div><b>25 июля</b><br>Окончание приёма на бюджет</div><div><b>10 августа</b><br>Зачисление, приказы</div><div><b>1 сентября</b><br>Начало учебного года</div></div></div></div>`)
++sec(`<h2>Направления подготовки</h2><div class="g g2"><div class="card"><h3>🎓 Бакалавриат</h3><ul>${FAC.flatMap(f=>f.p).map(p=>`<li>${p}</li>`).join('')}</ul></div><div class="card"><h3>🏅 Магистратура</h3><ul><li>Экономика и бизнес-аналитика</li><li>Финансовый менеджмент</li><li>Аудит и МСФО</li><li>Международная торговля</li><li>Цифровая трансформация</li><li>Государственное управление</li></ul></div></div>`,1)
++sec(`<div class="g g2"><div class="card"><h3>Необходимые документы</h3><ul><li>Паспорт или ID-карта</li><li>Аттестат или диплом (оригинал)</li><li>Сертификат ОРТ (для бакалавриата)</li><li>Медицинская справка</li><li>6 фотографий 3×4</li></ul></div><div class="card"><h3>Проходные баллы ОРТ (ориентир)</h3><div class="tw"><table><tr><th>Направление</th><th>Балл</th></tr><tr><td>Экономика</td><td>140</td></tr><tr><td>Финансы и кредит</td><td>135</td></tr><tr><td>Учёт и аудит</td><td>130</td></tr><tr><td>Менеджмент</td><td>130</td></tr><tr><td>Бизнес-информатика</td><td>145</td></tr><tr><td>Юриспруденция</td><td>150</td></tr></table></div></div></div>`)
++sec(`<h2>Частые вопросы</h2>${FAQ.map(([q,a])=>`<details name="faq"><summary>${q}</summary><p>${a}</p></details>`).join('')}<p style="margin-top:20px"><a class="btn bg1" href="#contacts" data-topic="Приёмная комиссия">Задать вопрос приёмной комиссии</a></p>`,1)},
+faculties:{t:'Факультеты и кафедры',h:()=>ph('Факультеты и кафедры','Выберите факультет, чтобы увидеть кафедры и профили обучения.')+sec(`<div class="fac"><div class="fl" id="fl2">${FAC.map((f,i)=>`<button class="chip" data-i="${i}">${f.i} ${f.n}</button>`).join('')}</div><div class="card" id="fp"></div></div>`),
+i:()=>{const sh=i=>{const f=FAC[i];$$('#fl2 .chip').forEach((b,j)=>b.classList.toggle('on',i==j));$('#fp').innerHTML=`<div class="ic">${f.i}</div><h2>Факультет ${f.n}</h2><p>${f.d}</p><div class="g g2"><div><h3>Кафедры</h3><ul>${f.k.map(k=>`<li>${k}</li>`).join('')}</ul></div><div><h3>Профили обучения</h3><ul>${f.p.map(k=>`<li>${k}</li>`).join('')}</ul></div></div><p style="margin-top:18px"><a class="btn bn" href="#contacts" data-topic="Факультеты и кафедры">Задать вопрос деканату</a></p>`};$$('#fl2 .chip').forEach(b=>b.onclick=()=>sh(+b.dataset.i));sh(0)}},
+news:{t:'Новости и объявления',h:()=>ph('Новости и объявления','События, важные объявления и достижения университета.')+sec(nwBox(99))},
+about:{t:'Об университете',h:()=>ph('Об университете','Миссия, история, руководство и достижения НИУ КЭУ.')
++sec(`<div class="g g2"><div class="card"><h3>Миссия</h3><p>Готовить конкурентоспособных специалистов и развивать экономическую науку для устойчивого роста Кыргызстана и региона.</p></div><div class="card"><h3>История</h3><div class="tl"><div><b>Основание</b><br>Создание вуза как центра экономического образования страны.</div><div><b>Университет имени М. Рыскулбекова</b><br>Университету присвоено имя выдающегося экономиста и государственного деятеля.</div><div><b>Научно-исследовательский университет</b><br>Развитие науки, магистратуры и международных программ.</div></div></div></div>`)
++sec(`<h2>Руководство</h2><div class="g">${cards([['👤','Ректор','Общее руководство университетом'],['👤','Проректор по учебной работе','Образовательные программы и качество'],['👤','Проректор по науке','Исследования и инновации'],['👤','Проректор по международным связям','Партнёрства и мобильность']])}</div><p style="color:var(--mut);margin-top:12px">Имена и биографии руководства — на официальном портале keu.kg.</p>`,1)
++sec(`<div class="g g2"><div class="card"><h3>Лицензии и аккредитация</h3><ul><li>Государственная лицензия на образовательную деятельность</li><li>Институциональная и программная аккредитация</li><li>Внутренняя система обеспечения качества</li></ul></div><div class="card"><h3>Достижения</h3><ul><li>Статус научно-исследовательского университета</li><li>Победы студентов в республиканских олимпиадах</li><li>Рост числа международных программ</li></ul></div></div>`)},
+science:{t:'Наука и инновации',h:()=>ph('Наука и инновации','Исследования, конференции, публикации и студенческая наука.')
++sec(`<div class="g">${cards([['🔬','Исследования','Макроэкономика, финансы, цифровая экономика, региональное развитие и устойчивый бизнес.'],['📰','Публикации','Научный журнал университета, монографии, статьи в рецензируемых изданиях.'],['🎤','Конференции','Ежегодные международные конференции и круглые столы с участием практиков.'],['🧑‍🎓','Студенческая наука','Студенческое научное общество, гранты, олимпиады и стартап-клуб.']])}</div>`)
++sec(`<h2>Ближайшие научные события</h2><div class="tl"><div><b>Февраль</b><br>Конференция «Экономика Центральной Азии»</div><div><b>Апрель</b><br>Неделя студенческой науки</div><div><b>Октябрь</b><br>Форум «Цифровая экономика и финансы»</div></div>`,1)},
+international:{t:'Международное сотрудничество',h:()=>ph('Международное сотрудничество','Академическая мобильность, вузы-партнёры и обучение иностранных студентов.')
++sec(`<div class="g">${cards([['✈️','Академическая мобильность','Семестровый обмен, двойные дипломы, летние школы и стажировки.'],['🤝','Вузы-партнёры','Университеты России, Казахстана, Турции, Китая, Германии и других стран.'],['🌐','Иностранные студенты','Подготовительные курсы, поддержка в адаптации, помощь с жильём и документами.'],['🏆','Гранты и стипендии','Международные программы финансирования обучения и исследований.']])}</div>`)
++sec(`<div class="card"><h3>Вопросы по сотрудничеству?</h3><p style="margin-bottom:14px">Напишите в отдел международных связей.</p><a class="btn bn" href="#contacts" data-topic="Сотрудничество">Написать</a></div>`,1)},
+'student-life':{t:'Студенческая жизнь',h:()=>ph('Студенческая жизнь','Студсовет, клубы, мероприятия и инфраструктура кампуса.')
++sec(`<h2>Клубы и студсовет</h2><div class="g">${cards([['🗣️','Дебатный клуб','Публичные выступления и турниры.'],['📈','Инвестиционный клуб','Разбор рынков и торговые симуляции.'],['🤲','Волонтёры','Социальные проекты в Бишкеке.'],['🚀','Клуб предпринимателей','Стартапы и встречи с бизнесом.'],['🎭','Творческая студия','Театр, музыка и КВН.'],['🏛️','Студенческий совет','Голос студентов в управлении вузом.']])}</div>`)
++sec(`<h2>Кампус и инфраструктура</h2>${gallery()}<div class="g" style="margin-top:18px">${cards([['📚','Библиотека','Читальные залы и электронные базы.'],['🍽️','Столовая и кафе','Питание на территории.'],['🏠','Общежитие','Места для иногородних.'],['🏋️','Спорткомплекс','Секции и соревнования.']])}</div>`,1)},
+contacts:{t:'Контакты',h:()=>ph('Контакты','Адрес в Бишкеке, телефоны, режим работы и форма обратной связи.')
++sec(`<div class="g g2"><div><div class="card" style="margin-bottom:18px"><h3>Как нас найти</h3><p>📍 ул. Тоголок Молдо, 58, г. Бишкек<br>📞 Приёмная комиссия: +996 (312) 00-00-00<br>📞 Деканаты: +996 (312) 00-00-01<br>✉️ info@keu.kg · admission@keu.kg<br>🕘 Пн–Пт 9:00–18:00, Сб 9:00–13:00</p><a class="btn bn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Кыргызский+экономический+университет+Бишкек">Открыть на карте</a></div><svg class="map" viewBox="0 0 400 240" role="img" aria-label="Схема проезда к университету"><rect width="400" height="240" fill="#e9eef8"/><path d="M0 70H400M0 160H400M110 0V240M280 0V240" stroke="#fff" stroke-width="14"/><path d="M0 200L400 40" stroke="#fff" stroke-width="10"/><text x="12" y="62" font-size="12" fill="#5b667a">пр. Чуй</text><text x="288" y="20" font-size="12" fill="#5b667a">ул. Тоголок Молдо</text><circle cx="200" cy="115" r="12" fill="#c9a227" stroke="#0b2a5b" stroke-width="3"/><text x="200" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0b2a5b">НИУ КЭУ</text></svg></div><div class="fw"></div></div>`)}
+};
+/* forms */
+function formHTML(){return `<form class="card" novalidate><h3>Форма обратной связи</h3><label for="f1">ФИО</label><input id="f1" name="n" autocomplete="name"><div class="er"></div><label for="f2">Телефон или e-mail</label><input id="f2" name="c" autocomplete="email"><div class="er"></div><label for="f3">Тема обращения</label><select id="f3" name="t">${['Приёмная комиссия','Факультеты и кафедры','Сотрудничество','Другое'].map(o=>`<option${o==TOPIC?' selected':''}>${o}</option>`).join('')}</select><label for="f4">Сообщение</label><textarea id="f4" name="m" rows="4"></textarea><div class="er"></div><label class="ck"><input type="checkbox" name="a"> Согласен(на) на обработку персональных данных</label><div class="er"></div><button class="btn bn" type="submit">Отправить обращение</button></form>`}
+function mount(box){box.innerHTML=formHTML();const f=box.firstChild,er=[...f.querySelectorAll('.er')];f.onsubmit=e=>{e.preventDefault();const v=f.elements,c=v.c.value.trim(),ok=[v.n.value.trim().split(/\s+/).filter(Boolean).length>=2&&v.n.value.trim().length>=5,/^\S+@\S+\.\S+$/.test(c)||c.replace(/\D/g,'').length>=9,v.m.value.trim().length>=10,v.a.checked],msg=['Введите фамилию и имя полностью','Укажите e-mail или телефон (не менее 9 цифр)','Сообщение — не менее 10 символов','Нужно согласие на обработку данных'];er.forEach((x,i)=>x.textContent=ok[i]?'':msg[i]);const bad=ok.indexOf(false);if(bad>=0){[v.n,v.c,v.m,v.a][bad].focus();return}const b=f.querySelector('button');b.disabled=true;b.textContent='Отправка…';setTimeout(()=>{box.innerHTML=`<div class="card ok" role="status"><div class="ic">✅</div><h3>Обращение отправлено</h3><p>Спасибо! Мы ответим в ближайшие рабочие дни.</p><br><button class="btn bn">Отправить новое сообщение</button></div>`;box.querySelector('button').onclick=()=>mount(box)},900)}}
+/* news */
+function nwInit(b){const lim=+b.dataset.lim,cats=['Все',...new Set(NEWS.map(n=>n.c))];let c='Все',q='';b.innerHTML=`<div class="chips">${cats.map(x=>`<button class="chip" data-c="${x}">${x}</button>`).join('')}</div>${lim>9?'<input class="srch" type="search" placeholder="Поиск по новостям" aria-label="Поиск по новостям">':''}<div class="g nl"></div>`;
+const dr=()=>{b.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.dataset.c==c));let a=NEWS.filter(n=>(c=='Все'||n.c==c)&&(n.t+n.x).toLowerCase().includes(q));a=a.slice(0,lim);b.querySelector('.nl').innerHTML=a.length?a.map(n=>`<article class="card nc" tabindex="0" data-id="${n.id}"><div class="meta"><span>${n.d}</span><span class="tag">${n.c}</span></div><h3>${n.t}</h3><p>${n.x.slice(0,90)}…</p></article>`).join(''):'<p>Ничего не найдено. Измените запрос или выберите другую категорию.</p>';b.querySelectorAll('.nc').forEach(x=>{const o=()=>{const n=NEWS.find(y=>y.id==x.dataset.id);$('#dlg').innerHTML=`<div class="meta"><span>${n.d}</span><span class="tag">${n.c}</span></div><h2>${n.t}</h2><p>${n.x}</p><button class="btn bn" onclick="dlg.close()">Закрыть</button>`;$('#dlg').showModal()};x.onclick=o;x.onkeydown=e=>{if(e.key=='Enter')o()}})};
+b.querySelectorAll('.chip').forEach(x=>x.onclick=()=>{c=x.dataset.c;dr()});const s=b.querySelector('.srch');if(s)s.oninput=()=>{q=s.value.trim().toLowerCase();dr()};dr()}
+/* router */
+function route(){let id=location.hash.slice(1);if(!R[id])id='home';const p=R[id];document.title=(id=='home'?'':p.t+' — ')+'НИУ КЭУ им. М. Рыскулбекова';$('#app').innerHTML=p.h();p.i&&p.i();$$('.nw').forEach(nwInit);$$('.fw').forEach(mount);$$('[data-n]').forEach(e=>{const t=+e.dataset.n,s=e.dataset.s||'';let k=0;const iv=setInterval(()=>{k=Math.min(t,k+Math.ceil(t/40));e.textContent=k.toLocaleString('ru-RU')+s;if(k>=t)clearInterval(iv)},30)});$$('nav a[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r==id&&!a.classList.contains('cta')));$('#nv').classList.remove('open');$('#bg').textContent='☰';$('#bg').setAttribute('aria-expanded','false');scrollTo(0,0)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-topic]');if(a)TOPIC=a.dataset.topic});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
